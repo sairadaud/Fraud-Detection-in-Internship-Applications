@@ -1,0 +1,11 @@
+Name,Email,Phone,College,CGPA,Skills,Submission_Time,IP_Address,Valid_Email,Time_Difference,Submission_Timestamp,Anomaly,Cluster,Alert
+4,39,20,7,2.07,0,2026-07-01 09:24:00,7,True,,1782897,Fraud,0,⚠ Suspicious Application
+19,196,193,1,5.5,5,2026-07-01 12:46:00,5,True,0 days 01:18:00,1782909,Fraud,0,⚠ Suspicious Application
+1,7,16,0,2.14,7,2026-07-02 21:09:00,11,True,0 days 00:01:00,1783026,Fraud,0,⚠ Suspicious Application
+18,178,0,2,-1.0,7,2026-07-02 21:28:00,43,True,0 days 00:19:00,1783027,Fraud,0,⚠ Suspicious Application
+2,19,195,6,3.06,0,2026-07-03 11:20:00,39,True,0 days 00:07:00,1783077,Fraud,1,⚠ Suspicious Application
+14,143,185,0,3.98,6,2026-07-04 00:51:00,12,True,0 days 00:45:00,1783126,Fraud,1,⚠ Suspicious Application
+2,21,4,1,2.91,1,2026-07-04 09:44:00,1,True,0 days 00:42:00,1783158,Fraud,1,⚠ Suspicious Application
+3,36,27,0,3.92,0,2026-07-04 13:53:00,29,True,0 days 00:02:00,1783173,Fraud,1,⚠ Suspicious Application
+14,148,147,0,2.02,0,2026-07-04 17:21:00,1,True,0 days 00:44:00,1783185,Fraud,1,⚠ Suspicious Application
+0,6,42,0,2.02,2,2026-07-04 19:03:00,45,True,0 days 00:39:00,1783191,Fraud,1,⚠ Suspicious Application
